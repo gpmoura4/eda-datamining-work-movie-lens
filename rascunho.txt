@@ -1,0 +1,14 @@
+# (3) Distribuição de avaliações por filme
+"""
+        Eixo X (horizontal)
+        Número de avaliações por filme
+
+        X = 1 → filmes que foram avaliados 1 vezes
+        X = 50 → filmes que foram avaliados 50 vezes
+        X = 1000 → filmes muito populares
+        
+        Eixo Y (vertical)
+        Quantidade de filmes (frequência)
+        
+        Y = 2000 → existem ~2000 filmes naquela faixa
+"""
